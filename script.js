@@ -39,42 +39,4 @@ navLinks.forEach(function (link) {
 });
 
 
-// const hamburger = document.getElementById("hamburger");
-// const navMenu = document.getElementById("nav-mennu");
-// const header = document.querySelector(".header");
-// const navLinks = navMenu.querySelectorAll("a");
 
-// function setMenu(open) {
-//     navMenu.classList.toggle("active", open);
-//     hamburger.setAttribute("aria-expanded", String(open));
-//     hamburger.querySelector("i").className = open ? "fa-solid fa-xmark" : "fa-solid fa-bars";
-// }
-
-// hamburger.addEventListener("click", () => {
-//     setMenu(!navMenu.classList.contains("active"));
-// });
-
-// navLinks.forEach((link) => link.addEventListener("click", () => setMenu(false)));
-
-// document.addEventListener("keydown", (e) => {
-//     if (e.key === "Escape") setMenu(false);
-// });
-
-// // Bayangan pada header saat halaman di-scroll
-// window.addEventListener("scroll", () => {
-//     header.classList.toggle("scrolled", window.scrollY > 10);
-// }, { passive: true });
-
-// // Tandai menu yang sedang aktif sesuai section yang terlihat
-// const sections = document.querySelectorAll("main section[id], .skills[id]");
-
-// const observer = new IntersectionObserver((entries) => {
-//     entries.forEach((entry) => {
-//         if (!entry.isIntersecting) return;
-//         navLinks.forEach((link) => {
-//             link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
-//         });
-//     });
-// }, { rootMargin: "-40% 0px -55% 0px" });
-
-// sections.forEach((section) => observer.observe(section));
